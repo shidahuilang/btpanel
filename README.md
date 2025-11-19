@@ -1,4 +1,10 @@
 # btpanel
+宝塔开心版11.+
+（默認安裝11.0.0 請通過在線升級11.2.0）全新安裝腳本（包含Centos Debian Ubuntu Fedora 等系統）
+```
+if [ -f /usr/bin/curl ];then curl -sSO https://io.bt.sb/install/install_latest.sh;else wget -O install_latest.sh https://io.bt.sb/install/install_latest.sh;fi;bash install_latest.sh && rm -rf install_latest.sh
+```
+
 
 宝塔纯净版9.6.0
 
