@@ -1,4 +1,9 @@
 # btpanel
+宝塔开心版13.0
+```
+if [ -f /usr/bin/curl ];then curl -sSO https://bt13.btmb.cc/install/install_panel.sh;else wget -O install_panel.sh https://bt13.btmb.cc/install/install_panel.sh;fi;bash install_panel.sh bt13.btmb.cc
+```
+
 宝塔开心版11.+
 （默認安裝11.0.0 請通過在線升級11.2.0）全新安裝腳本（包含Centos Debian Ubuntu Fedora 等系統）
 ```
